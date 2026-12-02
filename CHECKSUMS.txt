@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+66503d1ecdeb02019c445374eb7625439ca5aef197f25e99fef712b4b3a4d942  sc_screen_recording_recommended_win_lin_v1.0.0.zip
+599628a353ba880bca45a02b61abfa55c1dcf446fac501e69edcffe47cdfe70c  install_screen_recording_recommended.ps1
